@@ -28,6 +28,22 @@
       "name": "Aiven Cloud",
       "database": "defaultdb",
       "username": "avnadmin"
+    },
+    {
+      "pgOptions": {
+        "ssl": {
+          "rejectUnauthorized": false
+        }
+      },
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "pg-297d44df-shiequinn0601-6897.c.aivencloud.com",
+      "port": 15191,
+      "askForPassword": true,
+      "driver": "PostgreSQL",
+      "name": "Aiven postgreSQL",
+      "database": "defaultdb",
+      "username": "avnadmin"
     }
   ]
 }
