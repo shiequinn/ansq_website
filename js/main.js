@@ -1,3 +1,9 @@
+const API_URL =
+  window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost'
+    ? 'http://localhost:15191/api/reviews'
+    : 'https://ansq-website.onrender.com/api/reviews';
+
+
 // Hamburger menu toggle
 const hamburger = document.querySelector('.hamburger');
 const navMenu = document.querySelector('.nav-menu');
@@ -62,7 +68,7 @@ async function loadReviews() {
 
   let reviews = [];
   try {
-    const response = await fetch('https://ansq-website.onrender.com/api/reviews');
+    const response = await fetch(API_URL);
     if (response.ok) {
       reviews = await response.json();
     }
@@ -146,7 +152,7 @@ document.addEventListener('DOMContentLoaded', () => {
       rating,
     };
 try {
-    const response = await fetch('https://ansq-website.onrender.com/api/reviews', {
+    const response = await fetch(API_URL, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
