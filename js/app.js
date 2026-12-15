@@ -5,7 +5,7 @@ import cors from 'cors';
 
 const { Pool } = pkg;
 // Load environment variables
-dotenv.config({path: '../.env'});
+dotenv.config();
 
 const app = express();
 const port = process.env.PORT || 3000;
